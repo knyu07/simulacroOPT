@@ -1,0 +1,10 @@
+PLANTILLA WEB · UD1
+
+1. Sustituye Horizonte Digital en los cuatro HTML por un alias de clase no identificativo. No utilices datos personales en la URL pública, títulos, búsquedas ni nombres de repositorio.
+2. Publica el contenido de este ZIP en la raíz de un repositorio GitHub Pages. No subas el ZIP sin extraer.
+3. Crea tu cuenta y propiedad GA4 y el flujo web. Sustituye G-PON-TU-ID en medicion.js por tu ID real. Vuelve a publicar.
+4. La etiqueta se carga solo tras aceptar medición. Si no has puesto un ID válido no se envía tráfico. Puedes cambiar la elección desde el pie de página.
+5. Usa búsquedas de prueba: excel, diseño web, inglés. No introduzcas datos personales. El botón Completar recorrido abre una página de confirmación, no realiza matrículas reales. Las visitas y eventos de prueba sí se medirán de verdad.
+6. La plantilla incluye el envío del evento ver_temario al abrir un temario. Configura los demás ajustes en tu propiedad siguiendo el enunciado.
+
+Proyecto educativo, sin publicidad. La opción de consentimiento es un mecanismo básico para las pruebas de clase, no una certificación de cumplimiento legal para un sitio comercial. Mantén las pruebas en el ámbito docente autorizado.

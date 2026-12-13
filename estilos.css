@@ -1,0 +1,401 @@
+*{
+    box-sizing:border-box
+}
+
+body{
+    margin:0;color:#192d3b;
+    background:#f6f8fa;
+    font:16px/1.6 system-ui,Arial,sans-serif
+}
+
+a{
+    color:#145c70
+}
+
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{
+    outline:3px solid #d38b24;
+    outline-offset:3px
+}
+
+header{
+    background:#fff;
+    border-bottom:1px solid #dbe5e8
+} 
+
+.wrap{
+    width:min(1100px,92%);
+    margin:auto
+} 
+
+.nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:20px;
+    flex-wrap:wrap;
+    padding:16px 0
+}
+
+.brand{
+    font-weight:800;
+    font-size:20px;
+    text-decoration:none;
+    color:#153a4a
+}
+
+.brand small{
+    display:block;
+    font-size:11px;
+    letter-spacing:1.5px;
+    text-transform:uppercase;
+    color:#52636c
+}
+
+nav{
+    display:flex;
+    gap:22px;
+    flex-wrap:wrap
+}
+
+nav a{
+    text-decoration:none;
+    font-weight:650
+}
+
+nav a[aria-current=page]{
+    text-decoration:underline;
+    text-underline-offset:6px
+}
+
+.notice{
+    background:#e8f2f2;
+    padding:8px 0;
+    font-size:14px;
+    color:#234b54
+}
+
+.hero{
+    background:#153a4a;
+    color:#fff;
+    padding:56px 0
+}
+
+.hero .wrap{
+    display:grid;
+    grid-template-columns:1.7fr 1fr;
+    gap:32px;
+    align-items:center
+}
+
+.hero h1{
+    font-size:clamp(34px,5vw,56px);
+    line-height:1.12;
+    margin:12px 0 16px;
+    letter-spacing:-1.6px
+}
+
+.hero p{
+    max-width:57ch;
+    color:#e3eff2
+}
+
+.eyebrow{
+    font-size:12px;
+    letter-spacing:1.6px;
+    text-transform:uppercase;
+    font-weight:750
+}
+
+.hero aside{
+    background:#214d5c;
+    padding:24px;
+    border:1px solid #55818a;
+    border-radius:16px
+}
+
+.hero aside p{
+    margin:5px 0
+}
+
+.button,button{
+    display:inline-block;
+    background:#176578;
+    color:white;
+    border:1px solid transparent;
+    border-radius:8px;
+    padding:10px 17px;
+    font:inherit;
+    font-weight:650;
+    text-decoration:none;
+    cursor:pointer
+}
+
+.hero .button{
+    background:#fff;
+    color:#153a4a
+}
+
+.secondary{
+    background:transparent;
+    color:#145c70;
+    border:1px solid #6c929e
+}
+
+.hero .secondary{
+    color:#fff;
+    border-color:#a1bbc3
+}
+
+.actions{
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+    margin-top:22px
+}
+
+main section{
+    padding:36px 0
+}
+
+.section-title{
+    font-size:30px;
+    line-height:1.2;
+    margin:0 0 8px
+}
+
+h1{
+    font-size:36px;
+    line-height:1.2
+}
+
+h2,h3{
+    line-height:1.25
+}
+
+.muted{
+    color:#52636c
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:18px;
+    margin:24px 0
+}
+
+.card{
+    background:white;
+    border:1px solid #dce5e9;
+    border-radius:14px;
+    padding:22px;
+    min-width:0
+}
+.card h2,.card h3{
+    margin:12px 0 8px
+}
+.tag{
+    display:inline-block;
+    background:#e8f2f2;
+    color:#234b54;
+    padding:3px 9px;
+    border-radius:5px;
+    font-size:12px;
+    font-weight:700
+}
+
+.course-icon{
+    width:48px;
+    height:48px;
+    display:grid;
+    place-items:center;
+    background:#e8f2f2;
+    border-radius:12px;
+    font-weight:800;color:#176578;
+    font-size:20px
+}
+
+.search{
+    display:flex;
+    gap:10px;
+    align-items:end;
+    flex-wrap:wrap
+}
+
+.search label{
+    display:block;
+    font-weight:650
+}
+
+.search input{
+    padding:11px;
+    border:1px solid #8da1aa;
+    border-radius:8px;
+    font:inherit;
+    width:min(380px,100%);
+    background:#fff
+}
+
+.search div{
+    flex:1;
+    min-width:min(100%,200px)
+}
+
+details{
+    border-top:1px solid #dce5e9;
+    margin-top:18px;
+    padding-top:12px
+}
+
+summary{
+    cursor:pointer;
+    font-weight:700;
+    color:#145c70
+}
+
+footer{
+    background:#fff;
+    border-top:1px solid #dce5e9;
+    padding:24px 0;color:#52636c;
+    font-size:14px
+}
+
+.success{
+    max-width:680px;
+    margin:40px auto;
+    background:#fff;
+    border:1px solid #dce5e9;
+    border-radius:14px;
+    padding:36px
+}
+
+.check{
+    display:inline-grid;
+    place-items:center;
+    background:#e8f2f2;
+    color:#176578;
+    border-radius:50%;
+    width:48px;
+    height:48px;
+    font-size:27px;
+    font-weight:bold
+}
+
+.results{
+    min-height:180px
+}
+
+.page-head{
+    padding:32px 0 0
+}
+
+.page-head h1{
+    margin:8px 0
+}
+
+.page-head p{
+    margin:8px 0
+} 
+
+@media(max-width:720px){
+    .hero .wrap,.cards{grid-template-columns:1fr}
+    .hero{padding:32px 0}
+    .nav{gap:12px}nav{gap:14px}
+    .success{padding:22px;margin:24px auto}
+    .hero h1{font-size:36px}
+}
+/* Estilo editorial, ligero y sin dependencias externas. */
+body{
+    background:#faf9f6;
+    color:#242b28
+}
+
+header{
+    border-bottom:1px solid #ddd9d0
+}
+
+.brand{
+    color:#203e34
+}
+
+nav a,a,summary{
+    color:#285e48
+}
+
+.notice{
+    background:#eeeae1;
+    color:#48483e
+}
+
+.hero{
+    background:#ece9df;
+    color:#243b30;
+    border-bottom:1px solid #dcd7c9
+}
+
+.hero p{
+    color:#3f4b43
+}
+
+.hero aside{
+    background:#fff;
+    border:1px solid #d7d2c4;
+    border-radius:4px
+}
+
+.hero .button,.button,button{
+    background:#285e48;
+    color:#fff;
+    border-radius:4px
+}
+
+.hero .secondary,.secondary{
+    background:transparent;
+    color:#285e48;
+    border-color:#285e48
+}
+
+.card,.success{
+    border:1px solid #d9d7ce;
+    border-radius:4px;
+    box-shadow:none
+}
+
+.course-icon,.check{
+    background:#e8ede7;
+    color:#285e48;
+    border-radius:4px
+}
+
+.privacy-link{
+    font-size:13px;
+    padding:4px 8px;
+    background:transparent;
+    color:#285e48;
+    border:1px solid #285e48;
+    margin-left:12px
+}
+
+.consent-panel{
+    position:fixed;
+    bottom:16px;
+    left:16px;
+    right:16px;
+    max-width:630px;
+    margin:auto;
+    background:#fff;
+    border:1px solid #a9afa4;
+    box-shadow:0 4px 24px #0002;
+    padding:16px;
+    z-index:5;
+    border-radius:5px;
+    font-size:14px
+}
+.consent-panel p{
+    margin:0 0 10px
+}
+.consent-panel button{
+    margin:4px
+}
+.consent-panel[hidden]{
+    display:none
+}

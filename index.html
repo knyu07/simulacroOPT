@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Inicio | Horizonte Digital</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header>
+        <div class="wrap nav"><a href="index.html" class="brand">Horizonte Digital<small>Academia de formación</small></a>
+            <nav aria-label="Navegación principal">
+                <a href="index.html" aria-current="page">Inicio</a>
+                <a href="cursos.html">Cursos</a>
+                <a href="buscar.html">Buscar</a>
+            </nav>
+        </div>
+    </header>
+    <div class="notice">
+        <div class="wrap">Proyecto de clase · Medición de visitas opcional.</div>
+    </div><main><div class="hero">
+        <div class="wrap">
+            <div><div class="eyebrow">Formación online · Nivel inicial</div>
+            <h1>Aprende hoy.<br>Amplía tu horizonte.</h1>
+            <p>Descubre cursos de Excel, diseño web e inglés para adquirir nuevas competencias a tu ritmo.</p>
+            <div class="actions">
+                <a class="button" href="cursos.html">Explorar cursos</a>
+                <a class="button secondary" href="buscar.html">Buscar formación</a>
+            </div>
+        </div>
+        <aside>
+            <div class="eyebrow">Nuestra oferta</div>
+            <h2>Tres áreas de aprendizaje</h2>
+            <p>Herramientas digitales, creación web e idiomas.</p>
+            <p>Consulta los temarios y explora la sitio de formación.</p>
+        </aside></div></div><section class="wrap">
+            <h2 class="section-title">Encuentra tu próximo curso</h2>
+            <p class="muted">Elige el área que más te interese.</p>
+            <div class="cards"><article class="card" data-keywords="excel hojas de cálculo">
+                <div class="course-icon" aria-hidden="true">X</div>
+                <h2>Excel práctico</h2>
+                <p>Hojas de cálculo, fórmulas y gráficos.</p>
+                <a href="cursos.html">Ver cursos</a>
+            </article><article class="card" data-keywords="diseño web html css">
+                <div class="course-icon" aria-hidden="true">&lt;/&gt;</div>
+                <h2>Diseño web</h2>
+                <p>Construye páginas accesibles y adaptables.</p>
+                <a href="cursos.html">Ver cursos</a>
+            </article><article class="card" data-keywords="inglés idiomas">
+                <div class="course-icon" aria-hidden="true">EN</div>
+                <h2>Inglés online</h2>
+                <p>Practica comprensión y comunicación cotidiana.</p>
+                <a href="cursos.html">Ver cursos</a>
+            </article></div>
+            <form class="search" action="buscar.html" method="get">
+                <div>
+                    <label for="q">Buscar cursos</label>
+                    <input id="q" name="q" type="search" placeholder="Ej.: Excel" maxlength="30" list="course-terms" required>
+                </div>
+                <button type="submit">Buscar</button>
+            </form>
+            <datalist id="course-terms">
+                <option value="excel">
+                <option value="diseño web">
+                <option value="inglés">
+            </datalist>
+        </section>
+    </main>
+    <footer>
+        <div class="wrap">
+            Horizonte Digital · Proyecto educativo. Sin matrículas ni solicitudes comerciales.
+            <button type="button" id="privacy-settings" class="privacy-link">Preferencias de medición</button>
+        </div>
+    </footer>
+    <script src="medicion.js" defer></script>
+</body>
+</html>
