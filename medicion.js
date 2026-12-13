@@ -2,7 +2,7 @@
 // Sustituye el valor por el ID de medición de TU flujo web de GA4.
 const ID = "G-XCHWEB411W";
 const KEY = "16165958204";
-const validID = /^G-[A-Z0-9]+$/.test(ID) && ID !== "G-XCHWEB411W";
+const validID = /^G-[A-Z0-9]+$/.test(ID);
 let active = false;
 const panel = document.createElement("section");
 panel.className = "consent-panel";
